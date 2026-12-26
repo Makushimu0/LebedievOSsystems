@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Три системи</title>
+<link rel="stylesheet" href="css/style.css">
+<body>
+<main id="home">
+<header><strong><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 10 16 3 30 10 16 17Z M2 16 16 23 30 16M2 22 16 29 30 22"/></svg> Три системи</strong><button id="bio">Про мене ↗</button></header>
+<section>
+<h1>Один комп’ютер.<br><em>Три системи.</em></h1>
+<p id="intro"></p>
+<nav id="choices"></nav>
+</section>
+<footer><span>Вибери систему, щоб відкрити робочий стіл</span><time></time></footer>
+</main>
+<dialog><button id="dismiss" aria-label="Закрити">×</button><h2>Про мене</h2><p id="about"></p></dialog>
+<main id="desktop" hidden>
+<header><a href="#">‹ &nbsp;На головну</a><strong id="system"></strong><time></time></header>
+<article>
+<div class="bar"><span id="caption"></span><button id="closeWindow" aria-label="Закрити вікно">×</button></div>
+<div class="content"><img id="logo" alt=""><h2></h2><div id="copy"></div></div>
+</article>
+<nav id="dock"></nav>
+</main>
+<script src="js/app.js"></script>
+</body></html>
